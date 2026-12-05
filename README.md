@@ -464,6 +464,7 @@ Resources that help creators publish, grow, and monetize content.
 - [Growblog](https://growblog.io/) - Analytics built specifically for Ghost with click tracking and SEO audit.
 - [Umami](https://umami.is/) - Free open-source self-hosted analytics.
 - [GoatCounter](https://www.goatcounter.com/) - Free open-source analytics without cookies.
+- [Hitsteps](https://www.hitsteps.com/ghost-analytics/) - Live visitors, traffic sources and top pages for Ghost blogs, with a free plan.
 
 ### Search
 
