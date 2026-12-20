@@ -218,6 +218,7 @@ Commercial themes with advanced functionality and professional support.
 - [Tribune](https://luxethemes.com/theme/tribune) - Newspaper-style multi-column homepage with 5 post templates and 47 languages.
 - [Tozan](https://fueko.net/themes/tozan/) - Bold, modern editorial theme for magazines with membership tiers.
 - [Enova](https://enova.studio/themes/enova/) - Magazine-shaped theme for lifestyle/business publications with 4 homepage layouts.
+- [Bylinefold](https://bylinefold.guy-pressdee1.chatgpt.site/) - Ghost 6 magazine theme with linked co-authors, Hebrew layouts and per-post control over cover images.
 
 ### Theme Shops
 
