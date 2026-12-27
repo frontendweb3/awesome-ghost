@@ -737,6 +737,7 @@ Official integrations from the [Ghost integrations directory](https://ghost.org/
 - [BigCommerce](https://ghost.org/integrations/bigcommerce/) - E-commerce platform.
 - [Snipcart](https://ghost.org/integrations/snipcart/) - Shopping cart for static sites.
 - [X-Cart](https://ghost.org/integrations/x-cart/) - E-commerce platform.
+- [Plandalf](https://plandalf.com/docs/websites/ghost) - Checkouts, buy buttons and deadline timers in posts and pages, added with Code injection and an HTML card.
 
 ### Podcast
 
